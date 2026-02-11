@@ -1,0 +1,5 @@
+{
+  "name": "ShopLedger_1",
+  "description": "A digital ledger and ordering app for small shops, featuring admin dashboard, inventory management, order processing, and customer debt tracking.",
+  "requestFramePermissions": []
+}
